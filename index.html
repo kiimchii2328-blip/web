@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每天咖啡 Everyday Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 頁頭與導覽列 -->
+  <header class="site-header">
+    <div class="header-container">
+      <div class="logo">
+        <a href="#hero">
+          <span class="logo-title">每天咖啡</span>
+          <span class="logo-sub">Everyday Coffee</span>
+        </a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="切換選單" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#hero">首頁</a></li>
+          <li><a href="#about">關於我們</a></li>
+          <li><a href="#menu">菜單與價格</a></li>
+          <li><a href="#space-events">空間與活動</a></li>
+          <li><a href="#info">交通與營業時間</a></li>
+          <li><a href="#faq">常見問題</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 主要內容區 -->
+  <main>
+    <!-- 第一節：首頁主視覺 -->
+    <section id="hero" class="section-hero">
+      <div class="hero-image-wrap">
+        <img src="images/hero.jpg" alt="每天咖啡店景">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-tagline-en">Everyday Coffee — Every Day, Every Cup, Every Smile.</p>
+        <h1>每天一杯，天天好心情。</h1>
+        <div class="hero-sub-gallery">
+          <div class="hero-sub-card">
+            <img src="images/hero-cup.jpg" alt="每天一杯咖啡日常特寫">
+            <span>Every Cup</span>
+          </div>
+          <div class="hero-sub-card">
+            <img src="images/hero-smile.jpg" alt="顧客放慢腳步享受日常的舒心笑容">
+            <span>Every Smile</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第二節：關於我們 -->
+    <section id="about" class="section-about">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">ABOUT US</span>
+          <h2>關於我們</h2>
+        </div>
+
+        <div class="about-story-block">
+          <div class="about-story-text">
+            <h3>品牌故事</h3>
+            <p>每天咖啡（Everyday Coffee）由兩位行銷與流通管理系畢業生於 2024 年回到家鄉創立。店名源自我們希望大家每天喝完一杯咖啡後，都能感到開心、愉快，希望打造一個讓附近居民與學生放慢腳步、享受日常的舒心角落。我們選用台灣在地烘豆師的咖啡豆，甜點則採用在地小農的新鮮雞蛋與水果，讓每一份美味都融入在地特色。同時，我們鼓勵顧客外帶自備杯，並提供 10 元折抵優惠。對我們而言，咖啡不只是日常飲品，更是陪伴每一天的小小幸福。</p>
+          </div>
+          <div class="story-image-grid">
+            <img src="images/about-story.jpg" alt="創辦人沖煮咖啡與工作日常">
+            <img src="images/about-corner.jpg" alt="專為附近居民與學生打造的舒心角落">
+          </div>
+        </div>
+
+        <div class="about-features-block">
+          <h3>特色與堅持</h3>
+          <ul class="features-list">
+            <li class="feature-card">
+              <div class="card-img"><img src="images/about-beans.jpg" alt="向台灣在地烘豆師採購咖啡豆"></div>
+              <div class="card-body">
+                <span class="card-badge">01</span>
+                <p>咖啡豆向台灣在地烘豆師採購</p>
+              </div>
+            </li>
+            <li class="feature-card">
+              <div class="card-img dual">
+                <img src="images/about-eggs.jpg" alt="在地小農新鮮雞蛋">
+                <img src="images/about-fruits.jpg" alt="在地小農新鮮水果">
+              </div>
+              <div class="card-body">
+                <span class="card-badge">02</span>
+                <p>甜點使用在地小農的雞蛋與水果</p>
+              </div>
+            </li>
+            <li class="feature-card">
+              <div class="card-img"><img src="images/about-eco-cup.jpg" alt="外帶自備杯折抵 10 元"></div>
+              <div class="card-body">
+                <span class="card-badge">03</span>
+                <p>鼓勵顧客外帶自備杯，自備杯折抵 10 元</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第三節：菜單與價格 -->
+    <section id="menu" class="section-menu">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">MENU & PRICING</span>
+          <h2>菜單與價格</h2>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-img-wrap"><img src="images/menu-pourover.jpg" alt="手沖單品咖啡"></div>
+            <div class="menu-body">
+              <div class="menu-header">
+                <h3>手沖單品咖啡</h3>
+                <span class="menu-price">100–150 元</span>
+              </div>
+              <p class="menu-desc">依豆種選擇</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-img-wrap"><img src="images/menu-latte.jpg" alt="拿鐵"></div>
+            <div class="menu-body">
+              <div class="menu-header">
+                <h3>拿鐵</h3>
+                <span class="menu-price">80 元</span>
+              </div>
+              <p class="menu-desc">經典義式奶香</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-img-wrap dual">
+              <img src="images/menu-special-spring.jpg" alt="春季桂花烏龍拿鐵">
+              <img src="images/menu-special-summer.jpg" alt="夏季鳳梨氣泡美式">
+            </div>
+            <div class="menu-body">
+              <div class="menu-header">
+                <h3>季節特調</h3>
+                <span class="menu-price">120 元</span>
+              </div>
+              <p class="menu-desc">春季桂花烏龍拿鐵，夏季鳳梨氣泡美式</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-img-wrap"><img src="images/menu-waffle.jpg" alt="在地鬆餅"></div>
+            <div class="menu-body">
+              <div class="menu-header">
+                <h3>在地鬆餅</h3>
+                <span class="menu-price">100 元</span>
+              </div>
+              <p class="menu-desc">在地小農雞蛋，可改蛋奶素</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-img-wrap"><img src="images/menu-cake.jpg" alt="戚風蛋糕"></div>
+            <div class="menu-body">
+              <div class="menu-header">
+                <h3>戚風蛋糕</h3>
+                <span class="menu-price">110 元</span>
+              </div>
+              <p class="menu-desc">在地小農雞蛋，含雞蛋成分</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第四節：空間與活動 -->
+    <section id="space-events" class="section-space-events">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">SPACE & EVENTS</span>
+          <h2>空間與活動</h2>
+        </div>
+
+        <div class="space-block">
+          <h3>空間特色與規範</h3>
+          <ul class="space-rules">
+            <li>室內 30 席、戶外樹蔭區 20 席</li>
+            <li>內用提供插座與 Wi-Fi</li>
+            <li>寵物只能在戶外座位區，室內不開放</li>
+            <li>設有專屬兒童遊樂區，讓週末陪同父母前來的孩子也能開心玩耍</li>
+            <li>平日不限時</li>
+          </ul>
+          <div class="space-gallery">
+            <img src="images/space-indoor.jpg" alt="室內 30 席座位區">
+            <img src="images/space-outdoor.jpg" alt="戶外樹蔭區 20 席座位">
+            <img src="images/space-wifi-socket.jpg" alt="內用提供插座與 Wi-Fi 空間">
+            <img src="images/space-pet-outdoor.jpg" alt="戶外座位區寵物同行規範">
+            <img src="images/space-kids.jpg" alt="專屬兒童遊樂區">
+          </div>
+        </div>
+
+        <div class="events-block">
+          <h3>定期活動</h3>
+          <div class="event-grid">
+            <div class="event-card">
+              <div class="event-img-group">
+                <img src="images/event-coffee.jpg" alt="手沖咖啡體驗課現場">
+                <img src="images/event-beans-gift.jpg" alt="手沖咖啡體驗課含 100 公克咖啡豆">
+              </div>
+              <div class="event-card-body">
+                <p>手沖咖啡體驗課每月兩次，每人 600 元含 100 公克咖啡豆，每班限 10 人，需報名。</p>
+              </div>
+            </div>
+            <div class="event-card">
+              <div class="event-img-group">
+                <img src="images/event-dessert.jpg" alt="甜點製作工作坊">
+              </div>
+              <div class="event-card-body">
+                <p>每月舉辦一次甜點製作工作坊，每人 300 元，每班次 20 人，需報名。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第五節：交通與營業時間 -->
+    <section id="info" class="section-info">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">LOCATION & HOURS</span>
+          <h2>交通與營業時間（皆為示意資料）</h2>
+        </div>
+
+        <div class="info-content-wrap">
+          <div class="info-details-card">
+            <p><strong>地址：</strong>台中市西屯區示意路 100 號</p>
+            <p><strong>電話：</strong><a href="tel:0400000000">04-0000-0000</a></p>
+            <p><strong>Instagram：</strong>@everyday_coffee</p>
+            <p><strong>營業時間：</strong>週二至週日 10:00–19:00，週一公休</p>
+            <p><strong>交通：</strong>最近公車站步行約 5 分鐘；沒有專屬停車場，建議搭大眾運輸。</p>
+          </div>
+          <div class="info-visuals">
+            <div class="info-image-grid">
+              <img src="images/location-storefront.jpg" alt="門面外觀街景">
+              <img src="images/location-bus-walk.jpg" alt="最近公車站步行約 5 分鐘街景指引">
+            </div>
+            <div class="map-placeholder" role="region" aria-label="地圖示意">
+              <div class="map-content">
+                <span class="map-pin">📍</span>
+                <span class="map-tag">地圖示意</span>
+                <p class="map-text">台中市西屯區示意路 100 號</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第六節：常見問題 -->
+    <section id="faq" class="section-faq">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">FAQ</span>
+          <h2>常見問題</h2>
+        </div>
+
+        <div class="faq-policy-box">
+          <p>相關規定：平日可電話訂位，週末現場候位不接受預約；可刷卡與行動支付。</p>
+          <div class="faq-policy-imgs">
+            <img src="images/faq-payment.jpg" alt="支援信用卡與行動支付">
+            <img src="images/faq-pets-outdoor.jpg" alt="戶外樹蔭座位區寵物同行">
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <h3>常見問題（Q／答）</h3>
+          
+          <details class="faq-item">
+            <summary>Q：可以訂位嗎？</summary>
+            <div class="faq-answer">
+              <p>答：平日可透過電話訂位；週六與週日採現場候位，不接受預約訂位。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Q：有素食嗎？</summary>
+            <div class="faq-answer">
+              <p>答：在地鬆餅可調整為蛋奶素，戚風蛋糕則含有雞蛋成分。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Q：可以帶寵物嗎？</summary>
+            <div class="faq-answer">
+              <p>答：可以，但僅限於戶外樹蔭座位區同行（室內不開放）。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Q：可以刷卡嗎？</summary>
+            <div class="faq-answer">
+              <p>答：可以，店家支援信用卡與行動支付。</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-title">每天咖啡 Everyday Coffee</p>
+      <p class="footer-copy">&copy; 2024 Everyday Coffee. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="回到頂端">↑</button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
